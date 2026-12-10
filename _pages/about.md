@@ -24,6 +24,7 @@ redirect_from:
 - I am actively **seeking research discussion and collaboration opportunities**, so feel free to contact me!
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 One paper got accepted by [Journal of Software 2026]() (<span style="color:red">CCF-T1</span>)!
 - *2026.11*: &nbsp;🎉🎉 One paper got accepted by [Bioinformatics 2026]() (<span style="color:red">CCF-A</span>)!
 - *2026.11*: &nbsp;🎉🎉 One paper got accepted by [KDD 2026]() (<span style="color:red">CCF-A</span>)!
 - *2026.10*: &nbsp;🎉🎉 Congratulation! I was awarded <span style="color:red">the National Scholarship (Ph.D Students).</span> This is my fourth National Scholarship.
@@ -78,6 +79,7 @@ Our group currently includes four students: two Ph.D. students, four master stud
 
 
 #### 2026
+- ``JOS'26`` [A Proactive Requirement Clarification Method Based on Comprehensive Project Knowledge Across the Software Development Lifecycle](), Yingtao Fang, Zhi Jin, Anshun Hu, Tiankuo Zhao, Jia Li, **Dongming Jin**. (<span style="color:red">CCF-T1</span>)
 - ``KDD'26`` [The Floor Is Not the Limit: Recovering Atmospheric Backscatter from Spaceborne Lidar via Physics-Aligned Encoding](), Tianchi Xu, Yuanpeng He, Jintao Xu, Kang He, Linyu Li, Huanyao Zhang, **Dongming Jin**, Bohan Zhou, Wenpin Jiao, Zhi Jin. (<span style="color:red">CCF-A</span>)
 - ``NeurIPS'26``[BAT3R: Robust Online 3D Reconstruction with Bayesian Adaptive State Updates](), Lijian Li, Yuanpeng He, Yudian Zheng, Chung-ju Huang, Linyu Li, **Dongming Jin**, Wenpin Jiao, Zhi Jin, Chi-Man Pun. (<span style="color:red">CCF-A</span>)
 - ``TSE'26`` [A Needle in a Haystack: Intent-driven Reusable Artifacts Recommendation with LLMs](https://www.arxiv.org/abs/2509.11238), **Dongming Jin**, Zhi Jin, Xiaohong Chen, Zheng Fang, Linyu Li, Yuanpeng He, Jia Li, Yiran Zhang, Yingtao Fang.  (<span style="color:red">CCF-A</span>)
