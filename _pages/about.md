@@ -18,9 +18,11 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # 👋 About me
-- I am a four-year Ph.D. candidate at the [School of Computer Science](https://cs.pku.edu.cn/), [Peking University(PKU)](https://www.pku.edu.cn/). My supervisor is Prof. [Zhi Jin](https://scholar.google.com.hk/citations?user=ZC7SObAAAAAJ&hl). I expect to graduate in July 2028. Now I am a visiting researcher at Wuhan University, mentored by Prof. [Zhi Jin](https://scholar.google.com.hk/citations?user=ZC7SObAAAAAJ&hl). In addition, I collaborate closely with Prof. [Xiaohong Chen]() in East China Normal University.
-- I received my Bachelor's Degree in Computer Science at [XiDian University](https://www.xidian.edu.cn/) in 2023.
-- My research interests mainly focus on Requirements Engineering, Large Language Models, and AI for Software Engineering. I have published 10+ papers at the top international conferences and journals such as TSE, TOSEM, ICSE, ASE, ICML, ACL. 
+- I am Dongming Jin (靳东明), a four-year Ph.D student supervised by [Prof. Zhi Jin (金芝)](https://scholar.google.com.hk/citations?user=ZC7SObAAAAAJ&hl) at the [School of Computer Science, Peking University (北京大学计算机学院)](https://cs.pku.edu.cn/). Previously, I received my Bachelor's Degree in 2023 from [School of Computer Science and Technology, Xidian University (西安电子科技大学计算机学院)](https://www.xidian.edu.cn/).
+
+- My research focus on requirements engineering x LLM-based Agent, primarily the intelligent software requirements development (e.g., elicitation interviews) through knowledege-driven agent and agent intent development through requirements engineering methodlogy (e.g., intent completion). I have published 10+ papers at the top international conferences and journals such as TSE, TOSEM, ICSE, ASE, ICML, ACL, NeurIPS, KDD. 
+
+
 - I am actively **seeking research discussion and collaboration opportunities**, so feel free to contact me!
 
 # 🔥 News
