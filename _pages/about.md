@@ -18,7 +18,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # 👋 About me
-- I am Dongming Jin (靳东明), a four-year Ph.D student supervised by [Prof. Zhi Jin (金芝)](https://scholar.google.com.hk/citations?user=ZC7SObAAAAAJ&hl) at the School of Computer Science, Peking University [(北京大学计算机学院)](https://cs.pku.edu.cn/). Previously, I received my Bachelor's Degree in 2023 from School of Computer Science and Technology, Xidian University [(西安电子科技大学计算机学院)](https://www.xidian.edu.cn/).
+- I am Dongming Jin (靳东明), a four-year Ph.D student supervised by [Prof. Zhi Jin (金芝)](https://scholar.google.com.hk/citations?user=ZC7SObAAAAAJ&hl) at the School of Computer Science, Peking University [(北京大学计算机学院)](https://cs.pku.edu.cn/). Previously, I received my Bachelor's Degree in 2023 from School of Computer Science and Technology, Xidian University [(西安电子科技大学计算机科学与技术学院)](https://www.xidian.edu.cn/).
 
 - My research focus on requirements engineering x LLM-based Agent, primarily the intelligent software requirements development (e.g., elicitation interviews) through knowledege-driven agent and agent intent development through requirements engineering methodlogy (e.g., intent completion). I have published 10+ papers at the top international conferences and journals such as TSE, TOSEM, ICSE, ASE, ICML, ACL, NeurIPS, KDD. 
 
