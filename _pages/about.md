@@ -24,6 +24,7 @@ redirect_from:
 - I am actively **seeking research discussion and collaboration opportunities**, so feel free to contact me!
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 One paper got accepted by [TOIS 2026]() (<span style="color:red">CCF-A</span>)!
 - *2026.12*: &nbsp;🎉🎉 One paper got accepted by [Journal of Software 2026]() (<span style="color:red">CCF-T1</span>)!
 - *2026.11*: &nbsp;🎉🎉 One paper got accepted by [Bioinformatics 2026]() (<span style="color:red">CCF-A</span>)!
 - *2026.11*: &nbsp;🎉🎉 One paper got accepted by [KDD 2026]() (<span style="color:red">CCF-A</span>)!
