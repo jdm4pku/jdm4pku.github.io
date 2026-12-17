@@ -24,6 +24,7 @@ redirect_from:
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 One paper got accepted by [ICLR 2027]()! (<span style="color:red">CCF-A</span>)!
 - *2026.12*: &nbsp;🎉🎉 One paper got accepted by [LLMSC@ICSE 2027]()!
 - *2026.12*: &nbsp;🎉🎉 One paper got accepted by [TOIS 2026]() (<span style="color:red">CCF-A</span>)!
 - *2026.12*: &nbsp;🎉🎉 One paper got accepted by [Journal of Software 2026]() (<span style="color:red">CCF-T1</span>)!
